@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HumanHaven · Um lugar para organizar a sua vida</title>
+<meta name="description" content="Tarefas, projetos, agenda, finanças e hábitos num só lugar. No navegador, no Android, no iPhone e no Windows.">
+<meta name="theme-color" content="#14092b">
+<meta property="og:title" content="HumanHaven">
+<meta property="og:description" content="Um lugar para organizar a sua vida.">
+<meta property="og:image" content="https://humanhaven.lat/apple-touch-icon.png">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 44px; padding: 48px 20px 32px;
+    color: #eef0f4; font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(900px 560px at 50% 14%, #4c1d9599, transparent 70%), #0e0b18; }
+  header { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+  h1 img { display: block; width: min(440px, 82vw); height: auto; }
+  header p { font-size: clamp(18px, 2.6vw, 23px); color: #cfc6e8; }
+  header small { color: #9b93b3; font-size: 14px; }
+  main { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; width: min(980px, 100%); }
+  article { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 30px 22px 24px; border: 1px solid #ffffff1a; border-radius: 22px; background: #ffffff0a; }
+  article > svg { width: 44px; height: 44px; fill: none; stroke: #b69cff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  h2 { font-size: 20px; }
+  article p { color: #a9a3bd; font-size: 14.5px; flex: 1; }
+  .button { width: 100%; padding: 13px 16px; border-radius: 999px; background: linear-gradient(135deg, #6d28d9, #a855f7); color: #fff; font-weight: 700; text-decoration: none; }
+  .button:hover, .button:focus-visible { filter: brightness(1.12); }
+  .more { font-size: 13.5px; color: #9b93b3; min-height: 84px; }
+  a { color: #c4b0ff; }
+  footer { font-size: 13px; color: #837c99; text-align: center; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; max-width: 420px; } body { gap: 30px; justify-content: flex-start; } .more { min-height: 0; } }
+</style>
+</head>
+<body>
+<header>
+  <h1><img src="logo.svg" alt="HumanHaven"></h1>
+  <p>Um lugar para organizar a sua vida.</p>
+  <small>Tarefas, projetos, agenda, finanças e hábitos, com a mesma conta em todo lugar.</small>
+</header>
+<main>
+  <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.500 18.400 12 21c-2.500-2.600-3.800-5.600-3.800-9S9.500 5.600 12 3z"/></svg>
+    <h2>Navegador e PWA</h2>
+    <p>O painel completo, sem instalar nada.</p>
+    <a class="button" href="https://painel.humanhaven.lat">Abrir no navegador</a>
+    <div class="more">No iPhone: abra <a href="https://app.humanhaven.lat">app.humanhaven.lat</a> no Safari, toque em Compartilhar e em Adicionar à Tela de Início.</div>
+  </article>
+  <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M10.500 18.500h3"/></svg>
+    <h2>Android</h2>
+    <p>Hábitos, lembretes e caminhadas com GPS no celular.</p>
+    <a class="button" href="https://github.com/silneisoares/humanhaven-downloads/releases/download/android/HumanHaven.apk">Baixar para Android</a>
+    <div class="more">Se o Android pedir, permita instalar apps desta fonte.</div>
+  </article>
+  <article>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5.500l7-1v7h-7zM13.500 4.100l7-1v8.400h-7zM3.500 12.500h7v7l-7-1zM13.500 12.500h7v8.400l-7-1z"/></svg>
+    <h2>Windows</h2>
+    <p>Numa janela própria, com ícone ao lado do relógio.</p>
+    <a class="button" href="https://github.com/silneisoares/humanhaven-downloads/releases/latest/download/HumanHaven-Setup.exe">Baixar para Windows</a>
+    <div class="more">Se o Windows avisar, clique em Mais informações e em Executar assim mesmo.</div>
+  </article>
+</main>
+<footer><a href="https://painel.humanhaven.lat/privacidade">Privacidade</a></footer>
+</body>
+</html>
