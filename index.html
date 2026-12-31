@@ -20,6 +20,17 @@
   h1 img { display: block; width: min(440px, 82vw); height: auto; }
   header p { font-size: clamp(18px, 2.6vw, 23px); color: #cfc6e8; }
   header small { color: #9b93b3; font-size: 14px; }
+  .about { width: min(720px, 100%); }
+  .about summary { width: max-content; margin: 0 auto; cursor: pointer; list-style: none; color: #c4b0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .about summary::-webkit-details-marker { display: none; }
+  .about summary::after { content: "Ver mais"; }
+  .about[open] summary::after { content: "Ver menos"; }
+  .about > div { margin-top: 22px; padding: 28px 26px; border: 1px solid #ffffff1a; border-radius: 22px; background: #ffffff0a; text-align: left; color: #cfc6e8; font-size: 15.5px; }
+  .about h2, .about h3 { color: #eef0f4; line-height: 1.3; }
+  .about h3 { margin: 26px 0 8px; font-size: 17px; }
+  .about p + p, .about p + ul, .about ul + p, .about h2 + p { margin-top: 10px; }
+  .about ul { padding-left: 20px; }
+  .about li + li { margin-top: 5px; }
   main { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; width: min(980px, 100%); }
   article { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 30px 22px 24px; border: 1px solid #ffffff1a; border-radius: 22px; background: #ffffff0a; }
   article > svg { width: 44px; height: 44px; fill: none; stroke: #b69cff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -38,6 +49,59 @@
   <h1><img src="logo.svg" alt="HumanHaven"></h1>
   <p>Um lugar para organizar a sua vida.</p>
   <small>Tarefas, projetos, agenda, finanças, hábitos e lazer com a mesma conta em todo lugar.</small>
+  <details class="about">
+    <summary aria-label="Ver mais sobre o HumanHaven"></summary>
+    <div>
+      <h2>Um lugar para organizar a sua vida</h2>
+      <p>Imagine ter um lugar para organizar a sua vida sem precisar de vários aplicativos. Um para as tarefas, outro para a agenda, mais um para as contas, outro para beber água, um bloco de notas, uma planilha esquecida e uma lista de séries que você nunca lembra onde salvou.</p>
+      <p>Agora imagine tudo isso junto, com a mesma conta, no computador e no celular. <strong>Esse lugar é o HumanHaven.</strong></p>
+
+      <h3>Comece o dia sabendo o que importa</h3>
+      <p>Ao abrir, você vê o que é para hoje: compromissos, tarefas, o que está atrasado e o que vem por aí. E ainda recebe uma mensagem do dia, uma frase ou um versículo, para começar com o pé direito.</p>
+      <p>A agenda reúne compromissos e tarefas, e pode ser ligada ao Google Agenda.</p>
+
+      <h3>Um espaço para cada área da sua vida</h3>
+      <p>Trabalho, casa, estudos, um sonho antigo ou aquele projeto paralelo: cada um ganha o seu espaço, com tarefas, prazos, arquivos e anotações. Você pode convidar alguém por e-mail e cuidar junto.</p>
+      <ul>
+        <li><strong>Para o casal:</strong> carros, casa, compras, tarefas, desejos e documentos protegidos por senha própria.</li>
+        <li><strong>Para a família:</strong> tarefas, compras e desejos de cada um. Os responsáveis escolhem se cada filho vê o financeiro e os documentos.</li>
+        <li><strong>Para o trabalho:</strong> clientes, entregas, solicitações e faturas, sem se perder em conversas e papéis soltos.</li>
+      </ul>
+
+      <h3>Dinheiro às claras</h3>
+      <p>Contas a pagar e a receber, parcelas e cartões, mês a mês, com relatórios. Veja só o pessoal, só um projeto ou tudo junto, e saiba o que vence hoje antes de virar atraso.</p>
+
+      <h3>Cuide de você, um dia de cada vez</h3>
+      <p>Bons hábitos não nascem de um dia para o outro. O HumanHaven ajuda você a construir os seus:</p>
+      <ul>
+        <li><strong>Água:</strong> lembretes ao longo do dia, para beber aos poucos.</li>
+        <li><strong>Remédios:</strong> horários e quantidades, até diferentes em cada horário.</li>
+        <li><strong>Sono, dieta e leitura:</strong> registre e acompanhe.</li>
+        <li><strong>Academia e estudos:</strong> treinos, matérias, metas e cronômetro.</li>
+        <li><strong>Caminhada, corrida e bike:</strong> trajeto com GPS no celular, e uma imagem bonita para compartilhar a conquista.</li>
+      </ul>
+      <p>E com metas e rotina, você enxerga o quanto já avançou.</p>
+
+      <h3>Guarde o que é importante</h3>
+      <ul>
+        <li><strong>Notas:</strong> anote ideias na hora e, no Android, fixe na tela inicial.</li>
+        <li><strong>Diário:</strong> registre como foi o dia e como você se sentiu.</li>
+        <li><strong>Cofre:</strong> senhas e documentos criptografados, protegidos por uma senha só sua.</li>
+        <li><strong>Arquivos na nuvem:</strong> conecte o Google Drive, o OneDrive e o Dropbox.</li>
+      </ul>
+
+      <h3>Porque viver também é lazer</h3>
+      <p>Acompanhe séries, filmes e animes, marque os episódios, saiba quando sai o próximo e dê a sua nota. Escolha seus artistas e álbuns favoritos e, se usar o SoundHaven, veja as suas estatísticas de música.</p>
+      <p>No <strong>Explorar</strong>, siga pessoas, veja o que seus amigos estão assistindo e lendo, comente e compartilhe. Você escolhe o que mostrar no seu perfil.</p>
+
+      <h3>Tudo conversa entre si</h3>
+      <p>O que você cadastra uma vez aparece onde faz sentido. A tarefa do projeto está na sua lista, o compromisso está na agenda, a conta está no financeiro. Começou no computador? Continue no celular.</p>
+
+      <h3>Comece pequeno</h3>
+      <p>Você não precisa organizar tudo hoje. Anote uma tarefa. Crie um projeto. Beba um copo de água. O resto vem no seu tempo.</p>
+      <p><strong>HumanHaven. Sua vida, em um só lugar.</strong> 💜</p>
+    </div>
+  </details>
 </header>
 <main>
   <article>
